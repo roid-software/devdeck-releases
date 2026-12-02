@@ -2,6 +2,16 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.2.1 - 2026-12-02
+
+- Update all machines: every DevDeck updates to the latest release and relaunches
+- Agent Input: a collapsed box can be dragged to the bottom of the pane
+- Project knowledge search defaults to blink-code-16M (no ONNX Runtime)
+- Static models: int8 builds; add blink-code-16M
+- Auto routing judges meaning with an on-device Model2Vec model
+- Agent Input Auto: DevDeck picks who gets each message
+- Release workflow raises the version itself; make publish
+
 ## 0.2.0 - 2026-12-02
 
 Agents that work together, and one Agent Input for the whole window.
