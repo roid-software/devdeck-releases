@@ -2,6 +2,11 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.2.2 - 2026-12-02
+
+- Network over the internet: invite codes find machines anywhere
+- macOS bundle: declare local network use and the sync Bonjour service
+
 ## 0.2.1 - 2026-12-02
 
 - Update all machines: every DevDeck updates to the latest release and relaunches
