@@ -2,6 +2,11 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.2.3 - 2026-12-02
+
+- net: spawn on the node's runtime, not tokio::spawn, from UI calls
+- make dev/check: prune rustc's incremental cache, stop before a full disk
+
 ## 0.2.2 - 2026-12-02
 
 - Network over the internet: invite codes find machines anywhere
