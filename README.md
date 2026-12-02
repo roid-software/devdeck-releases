@@ -8,7 +8,7 @@ This repository holds the DevDeck releases and their changelog.
 
 ## Download
 
-**[Download the latest release](https://github.com/aikaara/devdeck-releases/releases/latest)**
+**[Download the latest release](https://github.com/roid-software/devdeck-releases/releases/latest)**
 and pick the file for your computer:
 
 | Computer | File |
@@ -87,4 +87,4 @@ Get-FileHash .\DevDeck-<version>-windows-x64-setup.exe -Algorithm SHA256
 ## Feedback
 
 Report problems and ask for features in the
-[issues](https://github.com/aikaara/devdeck-releases/issues).
+[issues](https://github.com/roid-software/devdeck-releases/issues).
