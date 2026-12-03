@@ -2,6 +2,21 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.2.4 - 2026-12-03
+
+- Agents board: agents out of sight, their questions and answers
+- Images travel with messages to agents on other machines
+- Auto: code-model scores on the prose scale; lean judge runs
+- hierarchy tests: follow the same-project team rule
+- Auto: read agent output with blink-code-16M
+- Agent Input: keep its rule across restarts
+- Auto: a quick model settles close calls
+- Composer → Claude Code / Codex: attached images arrive as images
+- Images to agents: keep temp screenshots, ⌘V/drop images in terminals; tidy Send-to threads; composer font
+- Network: show why an invited machine is not linked yet; log failed internet links
+- net: spawn on the node's runtime, not tokio::spawn, from UI calls
+- make dev/check: prune rustc's incremental cache, stop before a full disk
+
 ## 0.2.3 - 2026-12-02
 
 - net: spawn on the node's runtime, not tokio::spawn, from UI calls
