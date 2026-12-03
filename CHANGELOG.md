@@ -2,6 +2,24 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.2.5 - 2026-12-03
+
+- Pikaara is the default coding agent; devdeck-agent runs without prompts
+- Agents collaborate without talking in circles
+- Agent Input: questions scroll inside a small box; permissions stay with the user
+- Agent questions: stop agents bouncing a question between them
+- Agent Input: every agent's question, plain-words questions, review steps
+- Dev builds stop asking for the Keychain password on every launch
+- Agents resume their conversation after a restart
+- Agent questions: faster, readable, answerable to the end, or by another agent
+- Static analysis: four string slices that could panic on non-ASCII text
+- Fix all build warnings
+- Static analysis fixes: relay image names, phrase search
+- Agent questions come to the Agent Input
+- Composer: no panic on a non-ASCII character before an image token
+- Agent Input: no pane pills while the shared box is shown
+- make dev: RUST_BACKTRACE=1
+
 ## 0.2.4 - 2026-12-03
 
 - Agents board: agents out of sight, their questions and answers
