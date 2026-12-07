@@ -2,6 +2,15 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.2.7 - 2026-12-07
+
+- NATS tap: no panic on lines with leading multi-byte whitespace
+- Workspace clippy lints for bug and leak hunting, plus `make clippy`
+- Quit asks first when an editor tab has unsaved edits
+- Agent messaging: real team leads, one peer list, every agent reachable, notes searchable
+- Agent launch clears the shell's line before typing the command
+- Working agents get their session recorded too
+
 ## 0.2.5 - 2026-12-03
 
 - Pikaara is the default coding agent; devdeck-agent runs without prompts
