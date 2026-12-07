@@ -2,6 +2,16 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.2.8 - 2026-12-07
+
+- Release: the Store package check now stops a release
+- Pikaara in DevDeck: permission modes, first prompt, model list, one conversation per session
+- Drop four unused dependencies and three out-of-date TODO comments
+- Windows: keep the staged files for the Store package in CI
+- Windows: Microsoft Store package (MSIX), signed by the Store for free
+- Command Center: a dashboard address leads DevDeck to its API
+- Releases: GPG-sign SHA256SUMS.txt with the DevDeck release key
+
 ## 0.2.7 - 2026-12-07
 
 - NATS tap: no panic on lines with leading multi-byte whitespace
