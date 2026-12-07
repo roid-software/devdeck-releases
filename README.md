@@ -71,12 +71,34 @@ sudo ./install.sh --system  # or for all users, under /opt/devdeck
 
 ## Verify a download
 
-Each release has a `SHA256SUMS.txt`. Put it next to the downloaded file and run:
+Each release has a `SHA256SUMS.txt` with the checksum of every file, and `SHA256SUMS.txt.asc`,
+its signature by the DevDeck release key:
+
+```
+DevDeck Release Signing Key
+5520 6A9C 8D41 2AD8 ED49  B65B DBAE A47C 7798 771C
+```
+
+Put both next to the downloaded file. Import the key once
+([devdeck-release-key.asc](devdeck-release-key.asc) in this repository) and check that
+`gpg` prints the fingerprint above:
 
 ```sh
-shasum -a 256 --ignore-missing -c SHA256SUMS.txt   # macOS
-sha256sum --ignore-missing -c SHA256SUMS.txt       # Linux
+curl -fsSLO https://raw.githubusercontent.com/roid-software/devdeck-releases/main/devdeck-release-key.asc
+gpg --import --import-options show-only devdeck-release-key.asc   # shows the fingerprint
+gpg --import devdeck-release-key.asc
 ```
+
+Then check the signature and the file:
+
+```sh
+gpg --verify SHA256SUMS.txt.asc SHA256SUMS.txt                # must say "Good signature"
+shasum -a 256 --ignore-missing -c SHA256SUMS.txt               # macOS
+sha256sum --ignore-missing -c SHA256SUMS.txt                   # Linux
+```
+
+`gpg` also warns that the key is not certified with a trusted signature; that is expected
+unless you sign the key yourself. What matters is "Good signature" and the fingerprint.
 
 On Windows, compare the output of this command with the line for your file:
 
