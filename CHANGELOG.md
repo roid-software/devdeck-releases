@@ -2,6 +2,24 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.2.9 - 2026-12-08
+
+- Command Center: send prompts, agent time, PRs and tasks; a missing policy no longer blocks agents
+- Round of small gaps: trust prompt, secrets, bell, keys, palette, history filters, multi-select, hookups
+- BUILD_STATUS: current status and gap list
+- Memory dialog: graph view and Export to Obsidian
+- Agent link requests: queue, auto-approve, pending list, auto-arrange
+- Repo panel: open a pull request from the current branch, toggle draft
+- agent_cli tests keep anyhow as a dev-dependency
+- Store package: the reserved app name is a setting (MSIX_DISPLAY_NAME)
+- Release: the Store package check now stops a release
+- Pikaara in DevDeck: permission modes, first prompt, model list, one conversation per session
+- Drop four unused dependencies and three out-of-date TODO comments
+- Windows: keep the staged files for the Store package in CI
+- Windows: Microsoft Store package (MSIX), signed by the Store for free
+- Command Center: a dashboard address leads DevDeck to its API
+- Releases: GPG-sign SHA256SUMS.txt with the DevDeck release key
+
 ## 0.2.8 - 2026-12-07
 
 - Release: the Store package check now stops a release
