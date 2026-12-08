@@ -2,6 +2,13 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.3.2 - 2026-12-08
+
+- Phone messages through Mark: the outcome goes back to WhatsApp, not "see DevDeck"
+- Phone messages through Mark: any installed agent, picked by name or routed
+- sumary.md skipped
+- Settings: nine sections with Account first; Settings and sign-in on the top bar
+
 ## 0.3.1 - 2026-12-08
 
 - Fix the Insomnia v5 test export: a color value closed its raw string early
