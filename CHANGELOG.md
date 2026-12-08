@@ -2,6 +2,10 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.3.0 - 2026-12-08
+
+- Ask Mark from the Agent Input: Mark on the To list, the developer's own key in the key store
+
 ## 0.2.9 - 2026-12-08
 
 - Command Center: send prompts, agent time, PRs and tasks; a missing policy no longer blocks agents
