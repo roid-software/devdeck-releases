@@ -2,6 +2,11 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.3.1 - 2026-12-08
+
+- Fix the Insomnia v5 test export: a color value closed its raw string early
+- feat: add support for human-readable task summary
+
 ## 0.3.0 - 2026-12-08
 
 - Ask Mark from the Agent Input: Mark on the To list, the developer's own key in the key store
