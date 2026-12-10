@@ -2,6 +2,24 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.3.4 - 2026-12-10
+
+- Window buttons: reachable on small screens and where the system draws no title bar
+- Windows terminals: ConPTY by its own calling convention, a deeper stack, no abort on a failed start
+- Fix the build: Autopilot's background task needs gpui's AppContext
+- Pikaara as a process speaks JSON: a turn runs once, also across a restart
+- Terminals after a restart: saved queue, Autopilot on, background terminals kept
+- Release builds in minutes: no whole-program LTO by default, largest runners
+- File and folder pickers: DevDeck's own when the system's cannot open
+- Clone Git Repo: signs in when the repository asks
+- Update check: reads the release page when GitHub's API refuses
+- A restored terminal's old screen goes to the scrollback, not the screen
+- A restored terminal shows what it showed before DevDeck stopped
+- Background terminals: what keeps running is named, can be stopped, and is swept
+- Hardware: KiCad designs, checked and exported with KiCad's own tool
+- Terminals can run in a background service and outlive DevDeck
+- Hardware: a product in several parts, each flashed its own way, any vendor
+
 ## 0.3.3 - 2026-12-10
 
 - Agent terminals are told to carry on after a restart
