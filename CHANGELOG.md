@@ -2,6 +2,22 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.3.3 - 2026-12-10
+
+- Agent terminals are told to carry on after a restart
+- VS Code Copilot: its chats in Resume and Processes, DevDeck's tools in VS Code
+- Hardware: real devices and emulators, for people and agents
+- Agents run as processes carry on by themselves after a restart
+- Command Center: factory runs, factory lines and prompt quality
+- Release: installers wait in a draft staging release, not in workflow artifacts
+- Release workflow keeps artifacts 3 days (store bundle 7): the org's artifact storage filled up
+- Onboarding and a tour of the window
+- Phone tasks run in the CLI's auto mode: no approval needed for routine work
+- Phone: "allow all" allows the rest of the task; the question says how to answer
+- Phone messages run without the laptop: approvals asked on the phone, yes/no answers them
+- Processes in the app: agents run as JSON processes, DevDeck carries input and output between them
+- Agent processes: coding agents as JSON child processes, DevDeck carrying input and output between them
+
 ## 0.3.2 - 2026-12-08
 
 - Phone messages through Mark: the outcome goes back to WhatsApp, not "see DevDeck"
