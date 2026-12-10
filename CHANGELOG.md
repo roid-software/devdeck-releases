@@ -2,6 +2,18 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.3.6 - 2026-12-10
+
+- Hardware: Commands dropdown with the standard commands of what is running
+- Hardware installer: Renode on Intel Macs from Renode's Homebrew tap
+- Hardware: install the missing tools from the panel, on every platform
+- Hardware: Renode windows switch; firmware consoles close without a reset
+- Hardware: firmware consoles with the firmware's own commands; Clear; minimize to the top bar
+- Hardware: an agent builds a design's emulation, with the user's permission
+- Hardware: designs kept from agents on every machine; Add emulator writes the entry
+- Hardware: Run and Flash through a non-AI pipeline; designs kept from agents
+- Hardware: from the KiCad design to running firmware, watched by agents
+
 ## 0.3.5 - 2026-12-10
 
 - Three unused imports the development build warned about
