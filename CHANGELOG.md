@@ -2,6 +2,18 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.3.5 - 2026-12-10
+
+- Three unused imports the development build warned about
+- Update check: asks the release page first, GitHub's API only when the page names no file
+- Start at login: the background service brings its agents back before DevDeck is opened
+- Phone messages run with DevDeck closed: a relay beside the hub in the background service
+- Stale approvals: never open the task store of a project that has no tasks
+- Tests: the hub mirror joined to the hub it follows, over JSON
+- What runs out of sight is counted and listed; a Pikaara process opens its own store in a terminal
+- Agent processes keep working with DevDeck closed: the hub runs in the background service
+- Terminals on another machine: the background service runs on an SSH host
+
 ## 0.3.4 - 2026-12-10
 
 - Window buttons: reachable on small screens and where the system draws no title bar
