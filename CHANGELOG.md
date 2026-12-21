@@ -2,6 +2,11 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.3.8 - 2026-12-21
+
+- Checks: two app tests pass on a CI runner, and a hand run can name its range
+- Terminals: a launch line too long for the tty is run from the environment
+
 ## 0.3.7 - 2026-12-21
 
 - Sign-in test: the token-on-disk check walks the data folder's folders
