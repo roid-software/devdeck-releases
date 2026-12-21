@@ -2,6 +2,21 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.3.7 - 2026-12-21
+
+- Sign-in test: the token-on-disk check walks the data folder's folders
+- Sign-in: a redirect to a deployment that reports the same id is followed
+- Checks: no rustfmt step (the code is not rustfmt-formatted)
+- Reports: send queued crashes once the user says yes; order test uses a moving clock
+- Reports: a batch refused as stale (clock off) stays queued
+- Reports to Aikaara: crashes, error banners and feedback; Beta channel
+- Agent launch on Windows: the line is typed in the shell's own language
+- Hardware: DevDeck answers as the modem on an emulated UART
+- Hardware: kicad_route, a maze router within physical limits
+- Hardware: kicad_wiring, how the boards and chips of a product connect
+- Hardware: manufacturing check of a board (fab limits, voltage, current, acid traps)
+- Hardware: the user can open the whole product to the emulation agent
+
 ## 0.3.6 - 2026-12-10
 
 - Hardware: Commands dropdown with the standard commands of what is running
