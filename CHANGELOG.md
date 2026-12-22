@@ -2,6 +2,12 @@
 
 Changes in each DevDeck release, newest first.
 
+## 0.3.9 - 2026-12-22
+
+- Webhook catcher test: waits for the request to be stored
+- Updates: the installer is downloaded from the download bucket first
+- Releases: every published version is copied to a download bucket
+
 ## 0.3.8 - 2026-12-21
 
 - Checks: two app tests pass on a CI runner, and a hand run can name its range
